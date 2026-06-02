@@ -2,14 +2,14 @@ import cv2
 import numpy as np
 import os
 import mediapipe as mp
-from tensorflow.keras.models import load_model
+import tensorflow as tf
 
 # 1. Initialize MediaPipe Holistic
 mp_holistic = mp.solutions.holistic
 mp_drawing = mp.solutions.drawing_utils
 
 # 2. Load the trained AI Brain
-model = load_model('action.h5')
+model = tf.keras.models.load_model('action.h5')
 
 # 3. Target Words List (Replace these with your actual label meanings if known, 
 # otherwise we will display the predicted label index number)
