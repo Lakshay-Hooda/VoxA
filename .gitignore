@@ -1,0 +1,15 @@
+# Ignore the Virtual Environment
+asl_env/
+
+# Ignore the Video Dataset
+asl_dataset/
+
+# Ignore the Extracted Math Data
+extracted_data/
+
+# Ignore the Model Weights (Optional, but best practice if it gets large)
+action.h5
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
